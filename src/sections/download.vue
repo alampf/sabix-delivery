@@ -15,16 +15,17 @@
             real y disfruta de promociones exclusivas desde nuestra aplicación.
           </p>
 
-          <!-- Badges oficiales -->
-          <div class="flex flex-wrap items-center gap-4 mt-8">
-            <a href="https://play.google.com/store/games?hl=es_MX" target="_blank">
-              <img src="../assets/badge_googleplay_es.webp" alt="Descargar en Google Play"
-                class="h-14 transition duration-300 hover:scale-105" />
-            </a>
-
-            <a href="https://www.apple.com/mx/app-store/" target="_blank">
-              <img src="../assets/badge_apple_es.webp" alt="Disponible en App Store"
-                class="h-14 transition duration-300 hover:scale-105" />
+          <!-- Botón de descarga -->
+          <div class="mt-8">
+            <a href="https://github.com/alampf/sabix-delivery-apk/releases/download/v1.0/sabix_delivery_cliente.apk"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-3 bg-white hover:bg-[#f770f1] text-purple-950 font-bold text-lg px-8 py-4 rounded-full shadow-lg transition duration-300 hover:scale-105">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor" stroke-width="2.5">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+              </svg>
+              Descargar app
             </a>
           </div>
         </div>
