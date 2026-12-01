@@ -68,7 +68,7 @@ const cities = [
       <!-- Próximamente -->
       <div class="mt-16 text-center">
         <p class="text-gray-500 text-lg">
-          🚀 Muy pronto llegaremos a más ciudades.
+          Estamos trabajando juntos para llegar a mas lugares cerca de ti...
         </p>
       </div>
     </div>
