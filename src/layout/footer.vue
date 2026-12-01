@@ -105,22 +105,6 @@ import {
               <FontAwesomeIcon :icon="faXTwitter" class="text-xl" />
             </a>
           </div>
-
-          <div class="mt-8">
-            <p class="text-purple-100 mb-4">Descarga nuestra app</p>
-
-            <div class="flex flex-col gap-3">
-              <a href="https://www.apple.com/mx/app-store/" target="_blank">
-                <img src="../assets/badge_apple_es.webp" alt="App Store"
-                  class="h-12 w-fit hover:scale-105 transition" />
-              </a>
-
-              <a href="https://play.google.com/store/games?hl=es_MX" target="_blank">
-                <img src="../assets/badge_googleplay_es.webp" alt="Google Play"
-                  class="h-12 w-fit hover:scale-105 transition" />
-              </a>
-            </div>
-          </div>
         </div>
       </div>
 

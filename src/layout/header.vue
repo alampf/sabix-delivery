@@ -37,11 +37,11 @@ const menu = [
 
       <!-- Botones -->
       <div class="hidden lg:flex items-center gap-4">
-        <button
+        <!-- <button
           class="rounded-full border border-[#9D2A9C] px-6 py-2 font-semibold text-[#9D2A9C] transition hover:bg-[#9D2A9C] hover:text-white"
         >
           Iniciar sesión
-        </button>
+        </button> -->
 
         <button
           class="rounded-full bg-[#9D2A9C] px-6 py-2 font-semibold text-white transition hover:bg-[#7E097E]"

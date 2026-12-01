@@ -80,10 +80,14 @@ import { Clock3, MapPinned, Smartphone, Wallet } from '@lucide/vue';
         </div>
 
         <!-- Botón -->
-        <button
-          class="mt-10 bg-[#7e097e] hover:bg-[#9d2a9c] text-white font-semibold px-8 py-4 rounded-xl transition duration-300 shadow-lg hover:shadow-xl">
-          Quiero ser repartidor
-        </button>
+        <a href="https://github.com/alampf/sabix-delivery-apk/releases/download/v1.0/sabix_delivery_repartidor.apk"
+          rel="noopener noreferrer">
+          <button class=" mt-10 bg-[#7e097e] hover:bg-[#9d2a9c] text-white font-semibold px-8 py-4 rounded-xl transition
+          duration-300 shadow-lg hover:shadow-xl">
+            Quiero ser repartidor
+          </button>
+        </a>
+
       </div>
 
       <!-- Imagen -->
